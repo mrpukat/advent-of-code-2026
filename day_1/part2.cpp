@@ -25,7 +25,7 @@ int main(int argc, char* argv[]) {
 
 	std::map<int, int> counter;
 
-	std::cout << "Reading input from: " << argv[1] << std::endl;
+	std::cout << argv[1];
 	file_in.open (argv[1], std::ifstream::in);
 
 	if (file_in.is_open())
@@ -36,7 +36,7 @@ int main(int argc, char* argv[]) {
 		file_in.close();
 	}
 
-	std::cout << "Part2: " << process(std::move(counter)) << std::endl;
+	std::cout << " -> Part2: " << process(std::move(counter)) << std::endl;
 
 	return 0;
 }
