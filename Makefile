@@ -14,7 +14,7 @@ day3:
 
 day4:
 	@printf '\nday 4\n'
-	@cd day_4 && make run1 && make clean
+	@cd day_4 && make run && make clean
 
 day5:
 	@printf '\nday 5\n'

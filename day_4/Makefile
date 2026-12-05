@@ -10,7 +10,7 @@ part2: part2.cpp
 
 run: ex_run1 ex_run2
 
-run_all: ex_run1 ex_run2 run1 run2 
+run_all: ex_run1 run1 ex_run2 run2 
 
 run1: part1 data.txt
 	@./part1 data.txt
