@@ -19,3 +19,7 @@ day4:
 day5:
 	@printf '\nday 5\n'
 	@cd day_5 && make run && make clean
+
+day6:
+	@printf '\nday 6\n'
+	@cd day_6 && make ex_run1 && make clean
