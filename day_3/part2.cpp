@@ -73,7 +73,7 @@ int main(int argc, char* argv[]) {
 		file_in.close();
 	}
 
-	std::cout << " -> Part1: " << process(forest) << std::endl;
+	std::cout << " -> Part2: " << process(forest) << std::endl;
 
 	return 0;
 }
