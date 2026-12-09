@@ -23,8 +23,9 @@ ex_run1: part1 example.txt example2.txt example3.txt
 run2: part2 data.txt
 	@./part2 data.txt
 
-ex_run2: part2 example.txt
+ex_run2: part2 example.txt example3.txt
 	@./part2 example.txt
+	@./part2 example3.txt
 
 
 clean:

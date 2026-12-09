@@ -34,4 +34,4 @@ day8:
 
 day9:
 	@printf '\nday 9\n'
-	@cd day_8 && make ex_run1 && make clean
+	@cd day_9 && make run && make clean

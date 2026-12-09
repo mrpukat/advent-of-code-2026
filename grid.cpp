@@ -53,6 +53,18 @@ public:
         return found;
     }
 
+    bool find_first(char cmp, std::function< void( int, int ) >&& f) const {
+        for (int y{0}; y < higth(); ++y) {
+            for (int x{0}; x < with(); ++x) {
+                if (at(x,y) == cmp) {
+                    f(x,y);
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
     void for_node_neighbour(int x, int y, bool diag, std::function< void( char, int, int ) >&& f) const {
         
         for (int dx{-1}; dx <= 1; ++dx) {
