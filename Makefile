@@ -36,10 +36,10 @@ day9:
 	@printf '\nday 9\n'
 	@cd day_9 && make run && make clean
 
-day9:
+day10:
 	@printf '\nday 10\n'
-	@cd day_10 && make ex_run1 && make clean
+	@cd day_10 && make run && make clean
 
-day9:
+day11:
 	@printf '\nday 11\n'
 	@cd day_11 && make ex_run1 && make clean
