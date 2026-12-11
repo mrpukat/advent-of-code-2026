@@ -1,4 +1,4 @@
-all: day1 day2 day3 day4 day5 day6 day7 day8 day9 day10
+all: day1 day2 day3 day4 day5 day6 day7 day8 day9 day10 day11
 
 day1:
 	@printf 'day 1\n'
@@ -39,3 +39,7 @@ day9:
 day9:
 	@printf '\nday 10\n'
 	@cd day_10 && make ex_run1 && make clean
+
+day9:
+	@printf '\nday 11\n'
+	@cd day_11 && make ex_run1 && make clean
