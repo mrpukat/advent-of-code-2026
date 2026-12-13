@@ -22,10 +22,12 @@ day5:
 
 day6:
 	@printf '\nday 6\n'
+# Solved day 6 part 2 with pen and papper
 	@cd day_6 && make ex_run1 && make clean
 
 day7:
 	@printf '\nday 7\n'
+# Solved day 7 part 3 with z3 in python
 	@cd day_7 && make ex_run1 && make clean
 
 day8:
@@ -42,4 +44,4 @@ day10:
 
 day11:
 	@printf '\nday 11\n'
-	@cd day_11 && make ex_run1 && make clean
+	@cd day_11 && make run && make clean
