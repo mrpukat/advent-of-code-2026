@@ -15,6 +15,8 @@ public:
     int higth() const {return array.size();}
     int with() const {return array.at(0).length();}
 
+    bool empty() const { return array.empty(); }
+
     void print() const {
         for (int i{0}; i < higth(); ++i) {
             std::cout << array.at(i) << std::endl;
